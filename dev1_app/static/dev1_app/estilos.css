@@ -1,0 +1,80 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    padding: 36px;
+    max-width: 620px;
+    width: 100%;
+    border: 1px solid #e4e4e4;
+}
+
+.encabezado {
+    text-align: center;
+    padding-bottom: 24px;
+    border-bottom: 3px solid #4A90D9;
+    margin-bottom: 28px;
+}
+
+.encabezado h1 {
+    font-size: 30px;
+    color: #1a1a2e;
+    font-weight: 700;
+}
+
+.cargo {
+    color: #4A90D9;
+    font-size: 16px;
+    margin-top: 6px;
+    font-weight: 500;
+}
+
+.seccion {
+    margin-bottom: 20px;
+    padding: 16px 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #4A90D9;
+}
+
+.seccion h2 {
+    font-size: 15px;
+    color: #2c2c2c;
+    margin-bottom: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.seccion p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.seccion a {
+    font-size: 14px;
+    color: #4A90D9;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.seccion a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .tarjeta { padding: 24px 16px; }
+    .encabezado h1 { font-size: 24px; }
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'dev1_app/estilos.css' %}">
+    <title>Hoja de Vida - Dev 1</title>
+</head>
+<body>
+    <div class="tarjeta">
+        <div class="encabezado">
+            <h1>Tu Nombre Completo</h1>
+            <p class="cargo">Desarrollador Web</p>
+        </div>
+
+        <div class="seccion">
+            <h2>Datos personales</h2>
+            <p>📧 tu@correo.com</p>
+            <p>📍 Ciudad, País</p>
+            <p>📞 +57 000 000 0000</p>
+        </div>
+
+        <div class="seccion">
+            <h2>Perfil profesional</h2>
+            <p>Estudiante de ingeniería con enfoque en desarrollo web...</p>
+        </div>
+
+        <div class="seccion">
+            <h2>Formación académica</h2>
+            <p><strong>Universidad</strong> — Ingeniería de Sistemas</p>
+            <p>2021 - Presente</p>
+        </div>
+
+        <div class="seccion">
+            <h2>Enlace a repositorios</h2>
+            <a href="https://github.com/miikeepp" target="_blank">github.com/miikeepp</a>
+        </div>
+    </div>
+</body>
+</html>
